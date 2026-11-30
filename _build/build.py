@@ -86,6 +86,7 @@ ICONS = {
  "lock": '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
  "box": '<path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>',
  "book": '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M8 7h8M8 11h6"/>',
+ "card": '<rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2.5"/><path d="M4.5 16.5c.8-1.6 2-2.3 3.5-2.3s2.7.7 3.5 2.3M14 10h5M14 13h5"/>',
  "mic": '<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/>',
 }
 
@@ -171,11 +172,12 @@ home = f'''
 <p>Diabetes care means insulin twice a day, carefully timed meals, and regular conversations with your vet. DiaPetic keeps it all in one place, so you can see what has been given and what is still due.</p>
 </div>
 <div class="features">
-{feature("syringe", "Quick daily logging", "Record each shot with the time it was given, how much of each meal was eaten, glucose and ketone results, and a brief daily check-in that defaults to normal. You can log a shot from the reminder itself, without opening the app.")}
+{feature("syringe", "Quick daily logging", "Morning and evening share one card, with the routine for the time of day in front and a progress bar for what is done. Record each shot with the time it was given, how much of each meal was eaten, glucose and ketone results, and a brief daily check-in that defaults to normal. You can log a shot from the reminder itself, without opening the app.")}
 {feature("bell", "Reminders for each day", "Reminders for insulin, meals, medications, glucose checks and appointments, with a follow-up if a shot has not been recorded.")}
-{feature("doc", "Reports for your veterinarian", "Clear summaries covering 7 to 180 days, including shots, appetite, symptoms, weight, glucose curves and dose history, ready to share as a PDF. Your vet can see how things went between visits.")}
+{feature("doc", "Reports for your veterinarian", "Clear summaries covering 7 to 180 days, including shots, appetite, symptoms, weight, glucose curves, ketone tests and dose history, ready to share as a PDF. Your vet can see how things went between visits.")}
 {feature("cross", "Help in an emergency", "An emergency button on every screen with step-by-step guidance for low blood sugar, missed or repeated doses and other urgent situations.")}
-{feature("box", "Supply tracking", "Keeps track of the insulin bottle in use, spare bottles, syringes and food, and alerts you before anything runs low. That leaves time to order a refill.")}
+{feature("box", "Supply tracking", "Keeps track of the insulin bottle in use, spare bottles, syringes and food, and alerts you before anything runs low. That leaves time to order a refill. If your pharmacy sends refills on a schedule, DiaPetic can track each delivery date too.")}
+{feature("card", "Your pet's card", "Your pet's photo, breed, age, weight, microchip number and vet clinic on one card, ready to share as an information sheet with a sitter, boarding facility or new clinic.")}
 {feature("mic", "A daily journal", "Record observations by typing or speaking. Entries are saved with the day's records and included in your reports.")}
 </div>
 </div>
