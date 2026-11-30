@@ -37,7 +37,7 @@ NOTIFY = ('<p class="note">To be notified when DiaPetic is available, email '
 # Cloudflare Web Analytics: page views and visitors, no cookies. Described on the privacy page.
 CF_BEACON = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "420821ef366d4f3c9e3bdb2dcd1cd6da"}'></script><!-- End Cloudflare Web Analytics -->"""
 
-NAV = [("index.html", "Home"), ("help.html", "How to use"), ("faq.html", "FAQ & support"), ("privacy.html", "Privacy")]
+NAV = [("index.html", "Home"), ("help.html", "How to use"), ("learn.html", "Learn"), ("faq.html", "FAQ & support"), ("privacy.html", "Privacy")]
 
 # ---- Search engines -------------------------------------------------------------
 # Every page gets a canonical address and full Open Graph tags; indexable pages are listed in
@@ -68,9 +68,11 @@ ORG = {"@type": "Organization", "name": "DiaPetic", "url": f"{SITE}/", "logo": f
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "articles_content.py")).read())
 def article_file(slug): return f"{slug}.html"
-def article_cards():
+ART = {a[0]: a for a in ARTICLES}
+def article_cards(slugs=None):
+    items = [ART[x] for x in slugs] if slugs else ARTICLES
     return "".join(f'<a class="chapter" href="{article_file(a[0])}"><span class="num">{i}</span><span><strong>{a[3]}</strong><span>{a[2]}</span></span></a>'
-                   for i, a in enumerate(ARTICLES, 1))
+                   for i, a in enumerate(items, 1))
 
 def icon(path):
     return f'<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{path}</svg>'
@@ -91,7 +93,7 @@ CSSV = hashlib.md5(open(os.path.join(OUT, "style.css"), "rb").read()).hexdigest(
 
 def page(fname, title, desc, body, nav_key=None, og_type="website", schema=None, noindex=False, lastmod=None):
     nav = "".join(f'<a href="{href(h)}"{" aria-current=\"page\"" if h == (nav_key or fname) else ""}>{t}</a>' for h, t in NAV)
-    foot = "".join(f'<a href="{href(h)}">{t}</a>' for h, t in NAV) + '<a href="help.html#owner-guides">Guides for owners</a>'
+    foot = "".join(f'<a href="{href(h)}">{t}</a>' for h, t in NAV)
     url = page_url(fname)
     if noindex:
         seo = '\n<meta name="robots" content="noindex">'
@@ -216,7 +218,8 @@ home = f'''
 <h2>Help for the first months of pet diabetes</h2>
 <p>Plain guides on keeping records and getting ready for vet visits, whether or not you use DiaPetic.</p>
 </div>
-<nav class="chapters" aria-label="Guides for owners">{article_cards()}</nav>
+<nav class="chapters" aria-label="Guides for owners">{article_cards(HOME_FEATURED)}</nav>
+<p style="margin-top:20px"><a href="learn.html">See all {len(ARTICLES)} guides for owners</a></p>
 </div>
 </section>
 
@@ -466,8 +469,7 @@ hub = f'''
 </header>
 <nav class="chapters" aria-label="Guide chapters">{cards}</nav>
 <h2 id="owner-guides" style="margin-top:44px">Guides for owners</h2>
-<p style="margin-top:8px">Longer guides on keeping records and getting ready for vet visits.</p>
-<nav class="chapters" aria-label="Guides for owners">{article_cards()}</nav>
+<p style="margin-top:8px">Longer guides for owners on the first months, daily care, vet visits and what to do when something seems wrong are on the <a href="learn.html">Learn</a> page.</p>
 <p class="safety" style="margin-top:32px"><strong>Please note:</strong> DiaPetic keeps records and sends reminders. It does not recommend insulin doses or changes to treatment. Always follow your veterinarian\u2019s instructions.</p>
 <p style="margin:20px 0 56px">If you cannot find what you need, see the <a href="faq.html">FAQ</a> or email <a href="mailto:support@diapetic.com">support@diapetic.com</a>.</p>
 </div>
@@ -632,7 +634,7 @@ for slug, ttag, desc, h1, intro, secs, published, modified in ARTICLES:
     body = f'''
 <div class="wrap narrow">
 <header class="page-head">
-<p class="eyebrow"><a href="help.html#owner-guides">Guides for owners</a></p>
+<p class="eyebrow"><a href="learn.html">Learn</a></p>
 <h1>{h1}</h1>
 <p class="note">{AUTHOR_LINE} · Updated {nice_date(modified)}</p>
 {intro}
@@ -658,7 +660,28 @@ for slug, ttag, desc, h1, intro, secs, published, modified in ARTICLES:
               "image": f"{SITE}/img/icon-dog.png", "datePublished": published, "dateModified": modified,
               "author": ORG,
               "publisher": ORG, "mainEntityOfPage": page_url(article_file(slug)), "inLanguage": "en"}
-    page(article_file(slug), ttag, desc, body, nav_key="help.html", og_type="article", schema=[schema], lastmod=modified)
+    page(article_file(slug), ttag, desc, body, nav_key="learn.html", og_type="article", schema=[schema], lastmod=modified)
+
+# ---------------- Learn hub ----------------
+groups = "".join(f'<h2 style="margin-top:40px">{g}</h2><nav class="chapters" aria-label="{g}">{article_cards(sl)}</nav>' for g, sl in LEARN_GROUPS)
+learn_body = f'''
+<div class="wrap narrow">
+<header class="page-head">
+<p class="eyebrow">Learn</p>
+<h1>Guides for owners of diabetic dogs and cats</h1>
+<p class="lead">Plain guides on the first months after a diagnosis, daily care, vet visits and what to do when something seems wrong. They focus on keeping good records and knowing when to call your vet, whether or not you use DiaPetic.</p>
+</header>
+{groups}
+<p class="safety" style="margin-top:40px"><strong>Important:</strong> These guides are general information, not medical advice for your pet. DiaPetic is a record-keeping tool. It does not recommend insulin doses or changes to treatment and is not a substitute for veterinary care. Always follow your veterinarian\u2019s instructions.</p>
+<p style="margin:20px 0 56px">For step-by-step help with the app, see <a href="help.html">How to use DiaPetic</a>.</p>
+</div>
+'''
+LEARN_SCHEMA = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guides for owners of diabetic dogs and cats",
+                "url": page_url("learn.html"), "publisher": ORG,
+                "hasPart": [{"@type": "Article", "headline": a[3], "url": page_url(article_file(a[0]))} for a in ARTICLES]}
+page("learn.html", "Pet Diabetes Guides for Dog and Cat Owners | DiaPetic",
+     "Plain guides for owners of diabetic dogs and cats: the first 90 days, glucose meters, insulin schedules, vet visits, low blood sugar, ketones and when to call.",
+     learn_body, schema=[LEARN_SCHEMA])
 
 # robots.txt and sitemap.xml
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: {SITE}/sitemap.xml\n")

@@ -215,13 +215,219 @@ ARTICLES = [
 <p>Ketone tests appear on the Tracker, in History, on that day's glucose curve, in reports and in the clinic summary on the emergency screen. They are part of the free app. See <a href="guide-glucose.html#ketones">Ketone tests</a> in the DiaPetic guide and <a href="guide-emergency.html">When something seems wrong</a>.</p>
 """),
 ], "2026-11-23", "2026-11-23"),
+
+# ------------------------------------------------------------------
+("first-90-days-pet-diabetes",
+"The First 90 Days After a Pet Diabetes Diagnosis",
+"Your dog or cat was just diagnosed with diabetes. What the first three months usually look like, what to record each week, and the questions to ask your vet.",
+"The first 90 days after your dog or cat is diagnosed with diabetes",
+"""<p>A diabetes diagnosis can feel overwhelming. The good news is that many dogs and cats with diabetes go on to live full, comfortable lives with daily care and regular vet visits.</p>
+<p>The first few months are the busiest. Your vet is working out the right insulin dose for your pet, and you are learning a new routine. This guide explains what that time usually looks like and how good records help. Your vet decides the dose, the schedule and every change.</p>""",
+[
+("week1", "The first week: learning the routine", """
+<ul>
+<li>Your vet or a veterinary technician will show you how to store insulin, draw it up with the right syringe and give the shot. Ask them to watch you give one before you go home.</li>
+<li>Set fixed times for meals and shots, and keep the same food unless your vet changes it.</li>
+<li>Start a log on day one. Write down every shot, every meal and how much was eaten, plus thirst, urination, energy and anything unusual.</li>
+<li>Ask your vet what to do if your pet does not eat, and do not give insulin to a pet that has not eaten unless your vet has told you what to do.</li>
+</ul>
+"""),
+("dose", "Weeks 2 to 8: finding the right dose", """
+<p>Finding the right dose takes time, and it usually changes a few times. Veterinary guidelines describe checking glucose, with a glucose curve or a sensor, about 5 to 14 days after insulin starts and again after each dose change. Many vets also want to see your pet, including a weight check, every couple of weeks until the dose is settled.</p>
+<p>Your vet looks at more than glucose numbers. They want to know whether thirst, urination and appetite are coming back toward normal and whether your pet is holding a healthy weight. Your daily notes answer those questions.</p>
+<ul>
+<li>Never change the dose on your own, even if readings look high. Call your vet instead.</li>
+<li>Bring your log or a report to every recheck.</li>
+</ul>
+"""),
+("settle", "Months 2 and 3: settling in", """
+<p>Once the dose is working, visits usually become less frequent, and the routine starts to feel normal. Keep logging. Changes that happen slowly, such as thirst creeping back up or weight drifting, are easiest to see in a record. Ask your vet how often they want rechecks and lab work from here.</p>
+<p>Some cats with diabetes go into remission and no longer need insulin. Only your vet can decide that, so keep giving insulin as prescribed and keep recording.</p>
+"""),
+("weekly", "What to record each week", """
+<ul class="checklist">
+<li>Every shot: the time it was given and the amount, as prescribed</li>
+<li>Every meal and how much was eaten</li>
+<li>Thirst, urination, appetite and energy compared with usual</li>
+<li>Weight, if you can weigh your pet at home</li>
+<li>Glucose readings, if your vet asks you to test</li>
+<li>Vomiting, diarrhea, changes in the eyes or anything else that worries you</li>
+</ul>
+"""),
+("questions", "Questions to ask your vet", """
+<ul class="checklist">
+<li>What should I do if my pet does not eat, or eats only part of a meal?</li>
+<li>What should I do if a shot is missed, or if I am not sure it was given?</li>
+<li>Which signs mean I should call right away?</li>
+<li>Do you want me to check glucose or ketones at home? How often, and with which meter?</li>
+<li>When is the next recheck, and what should I bring?</li>
+</ul>
+"""),
+("diapetic", "How DiaPetic helps", """
+<p>DiaPetic keeps the daily log in one place: shots with the time they were given, meals, a quick daily check-in, glucose and ketone results, weight and notes. Reminders help you keep shot and meal times steady, and the app asks before logging a shot within 10 hours of another. Before each recheck you can share a summary with your vet. Start with <a href="guide-getting-started.html">Getting started</a> in the DiaPetic guide.</p>
+"""),
+], "2026-11-30", "2026-11-30"),
+
+# ------------------------------------------------------------------
+("choosing-a-glucose-meter-for-pets",
+"Choosing a Glucose Meter or Sensor for Your Pet",
+"Pet glucose meters, human meters and continuous glucose sensors compared: what each one does, questions to ask your vet, and how to keep your readings clear.",
+"Choosing a glucose meter or sensor for your dog or cat",
+"""<p>Many vets ask owners to check blood sugar at home. There are three main ways to do it, and your vet will recommend the one that suits your pet. This guide explains the differences so you know what to ask.</p>""",
+[
+("meters", "Glucose meters made for pets", """
+<p>A glucose meter reads a small drop of blood, usually from the ear or a paw pad. Veterinary guidelines favor meters calibrated for dogs and cats, such as the AlphaTrak 2, because the sugar in a pet's blood is spread differently than in a person's.</p>
+"""),
+("human", "Human glucose meters", """
+<p>Meters made for people are easy to find, but veterinary guidelines do not recommend them for pets because they can read differently. If your vet has asked you to use one, keep using the same meter so your readings can be compared, and tell your vet which one it is.</p>
+"""),
+("sensors", "Continuous glucose sensors", """
+<p>A continuous glucose sensor (CGM) is a small patch your vet places on your pet's skin. It measures glucose every few minutes for up to about two weeks, which shows patterns a single day of tests can miss, such as lows during the night.</p>
+<ul>
+<li>Sensors are placed when your vet decides they are needed.</li>
+<li>They measure glucose in the fluid under the skin, not in the blood, so they can lag behind when glucose changes quickly.</li>
+<li>Sensors do not always stay on for the full time. Even a few days of readings usually helps your vet.</li>
+<li>Your vet looks at the trend over days. Do not act on a single number. Call your vet if a reading worries you.</li>
+</ul>
+"""),
+("ask", "Questions to ask your vet", """
+<ul class="checklist">
+<li>Which meter or sensor do you recommend for my pet?</li>
+<li>Where should I take the blood sample, and can you show me how?</li>
+<li>How often should I test, and at what times?</li>
+<li>Which readings should make me call you?</li>
+<li>Do you want readings in mg/dL or mmol/L?</li>
+</ul>
+"""),
+("record", "Keeping your readings clear", """
+<ul>
+<li>Write down the time of each reading, the result and the device you used.</li>
+<li>Note when your pet last ate and last had insulin.</li>
+<li>If you switch meters, tell your vet, because readings from different devices are not always comparable.</li>
+</ul>
+<p>DiaPetic does not connect to meters or sensors. You enter each reading yourself and mark where it came from: Glucose meter, CGM sensor or At the vet. Readings show on that day's glucose curve and in the reports you share with your vet. See <a href="guide-glucose.html">Glucose, ketones and lab results</a>.</p>
+"""),
+], "2026-11-30", "2026-11-30"),
+
+# ------------------------------------------------------------------
+("diabetic-pet-emergency-or-off-day",
+"Diabetic Pet Emergency or Off Day? When to Call",
+"Signs that mean call your vet now, call today, or mention it at the next visit, for owners of diabetic dogs and cats who are not sure how worried to be.",
+"Emergency or an off day? When to call your vet about a diabetic pet",
+"""<p>Every diabetic pet has days that are a little off. Most are nothing serious, but some signs need a vet right away. This guide sorts common worries into three groups so you can decide quickly. If you are not sure which group something belongs in, call your vet or an emergency clinic. It is always fine to ask.</p>""",
+[
+("now", "Call your vet or an emergency clinic now", """
+<ul class="checklist">
+<li>Weakness, trembling, wobbling, confusion, a seizure or collapse. These can be signs of low blood sugar.</li>
+<li>Vomiting, refusing food, unusual tiredness, breath that smells sweet or like nail polish remover, or fast breathing. These can be signs of diabetic ketoacidosis (DKA).</li>
+<li>Your pet may have been given more insulin than prescribed, or two shots instead of one</li>
+<li>A glucose reading below the low number your vet gave you</li>
+<li>A ketone result your vet told you to call about</li>
+</ul>
+<p>See <a href="low-blood-sugar-diabetic-pets.html">Low blood sugar in diabetic dogs and cats</a> and <a href="ketones-dka-diabetic-pets.html">Ketones and DKA</a>.</p>
+"""),
+("today", "Call your vet today", """
+<ul class="checklist">
+<li>Your pet will not eat at shot time. Call before giving insulin, unless your vet has already told you what to do.</li>
+<li>Your pet ate less than half of a meal, or has eaten poorly for two meals in a row</li>
+<li>Vomiting once, or diarrhea, in a pet that otherwise seems well</li>
+<li>Straining to urinate, urinating small amounts often, or blood in the urine</li>
+<li>Readings that are much higher or lower than usual for more than a day</li>
+</ul>
+"""),
+("visit", "Mention it at the next visit, or call during office hours", """
+<ul class="checklist">
+<li>Thirst or urination slowly creeping back up</li>
+<li>Gradual weight loss or gain</li>
+<li>Cloudy-looking eyes, which can be cataracts in diabetic dogs</li>
+<li>Changes in energy, coat or behavior over a few weeks</li>
+</ul>
+<p>If any of these change quickly, or your pet seems unwell, call sooner.</p>
+"""),
+("record", "What to write down before you call", """
+<ul class="checklist">
+<li>What you noticed and when it started</li>
+<li>When the last shot was given and the amount given</li>
+<li>When your pet last ate, and how much</li>
+<li>Any recent glucose or ketone results</li>
+</ul>
+<p>Having these ready helps the clinic decide how soon to see your pet.</p>
+"""),
+("diapetic", "Help in DiaPetic", """
+<p>DiaPetic has a red emergency button on every screen. It offers one-tap calls to your vet, an emergency clinic and pet poison hotlines, a "Help me decide what to do" guide, and step-by-step help for low blood sugar, too much insulin, a shot you are not sure was given, not eating, vomiting and possible poisoning. See <a href="guide-emergency.html">When something seems wrong</a>.</p>
+"""),
+], "2026-11-30", "2026-11-30"),
+
+# ------------------------------------------------------------------
+("low-blood-sugar-diabetic-pets",
+"Low Blood Sugar in Diabetic Dogs and Cats: Signs",
+"The signs of low blood sugar in a diabetic dog or cat, what vets commonly advise you do first, when to get to a clinic, and what to write down afterward.",
+"Low blood sugar in diabetic dogs and cats: signs, first steps and what to record",
+"""<p>Low blood sugar (hypoglycemia) is the most urgent problem for a pet on insulin. It can happen after a shot when a pet has not eaten, after more exercise than usual, or when the dose is more than the body needs. It can become life-threatening quickly, so it helps to know the signs and have a plan before you need one.</p>""",
+[
+("signs", "Signs of low blood sugar", """
+<ul class="checklist">
+<li>Weakness or unusual tiredness</li>
+<li>Trembling or twitching</li>
+<li>Wobbling or trouble walking</li>
+<li>Confusion, restlessness or seeming not to see</li>
+<li>Sudden hunger or drooling</li>
+<li>A seizure or collapse</li>
+</ul>
+<p>Your pet may show some of these signs, not all of them. If you have a meter, a low reading confirms it, but do not delay care to test.</p>
+"""),
+("first", "What vets commonly advise you do first", """
+<p>Ask your vet now what they want you to do, and keep their instructions where everyone can find them. Common first steps from veterinary and pet first aid sources are:</p>
+<ul>
+<li>If your pet is awake and able to eat, offer some of their usual food.</li>
+<li>If your pet is weak, trembling or not responding well, rub a little corn syrup on the gums with a cotton swab rather than your fingers. Do not pour liquid into the mouth, because your pet could choke.</li>
+<li>Then call your veterinarian or go to an emergency clinic right away, even if your pet seems to improve. Bring the insulin and a syringe with you.</li>
+</ul>
+<p>Do not give the next insulin shot until you have talked with your vet.</p>
+"""),
+("prepare", "Be ready before it happens", """
+<ul class="checklist">
+<li>Keep corn syrup or glucose gel at home and when traveling, and ask your vet how much to use</li>
+<li>Save your vet's and the nearest emergency clinic's phone numbers</li>
+<li>Make sure everyone who cares for your pet knows the signs</li>
+<li>Log every shot right away, so no one gives a second one by mistake</li>
+</ul>
+"""),
+("record", "What to write down afterward", """
+<ul class="checklist">
+<li>When the signs started and what you saw</li>
+<li>Any glucose readings, with times</li>
+<li>What you gave and when</li>
+<li>When the last shot was given and the amount given</li>
+<li>When your pet last ate, and any extra exercise</li>
+</ul>
+<p>Your vet will use these notes to decide whether the dose or routine needs to change.</p>
+"""),
+("diapetic", "Help in DiaPetic", """
+<p>DiaPetic's emergency button opens a low blood sugar guide with the steps, one-tap calls to your vet and an emergency clinic, and a 5-minute timer that never asks you to wait before calling. What happened is saved to the journal, so it appears in the report you share with your vet. See <a href="guide-emergency.html">When something seems wrong</a>.</p>
+"""),
+], "2026-11-30", "2026-11-30"),
+
 ]
 
 # Further reading shown at the end of each guide (general sources checked Nov 23, 2026)
 SOURCES = {
+"first-90-days-pet-diabetes": ['<a href="https://www.aaha.org/diabetes-management/">AAHA Diabetes Management Guidelines</a>', '<a href="https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-info/managing-canine-diabetes">Cornell Riney Canine Health Center: Managing canine diabetes</a>'],
+"choosing-a-glucose-meter-for-pets": ['<a href="https://www.aaha.org/diabetes-management/">AAHA Diabetes Management Guidelines</a>', '<a href="https://www.aaha.org/resources/2018-aaha-diabetes-management-guideline-for-dogs-and-cats/continuous-glucose-monitoring-system/">AAHA: Continuous glucose monitoring</a>'],
+"diabetic-pet-emergency-or-off-day": ['<a href="https://www.aaha.org/diabetes-management/">AAHA Diabetes Management Guidelines</a>', '<a href="https://vcahospitals.com/resources/conditions-dog/troublesome-signs-every-owner-of-a-diabetic-pet-should-know">VCA: Troublesome signs every owner of a diabetic pet should know</a>', '<a href="https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-info/diabetes">Cornell Riney Canine Health Center: Diabetes</a>'],
+"low-blood-sugar-diabetic-pets": ['<a href="https://www.redcross.org/take-a-class/resources/learn-pet-first-aid/dog/hypoglycemia-blood-sugar-emergencies">American Red Cross Pet First Aid: Low blood sugar</a>', '<a href="https://www.aaha.org/diabetes-management/">AAHA Diabetes Management Guidelines</a>', '<a href="https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-info/diabetes">Cornell Riney Canine Health Center: Diabetes</a>'],
 "glucose-curve-at-home": ['<a href="https://www.aaha.org/diabetes-management/">AAHA Diabetes Management Guidelines</a>', '<a href="https://www.redcross.org/take-a-class/resources/learn-pet-first-aid/dog/hypoglycemia-blood-sugar-emergencies">American Red Cross Pet First Aid: Low blood sugar</a>'],
 "insulin-and-meal-schedule": ['<a href="https://www.aaha.org/diabetes-management/">AAHA Diabetes Management Guidelines</a>', '<a href="https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-info/diabetes">Cornell Riney Canine Health Center: Diabetes</a>'],
 "diabetic-pet-vet-visit-checklist": ['<a href="https://www.aaha.org/diabetes-management/">AAHA Diabetes Management Guidelines</a>'],
 "pet-insulin-supplies": ['<a href="https://www.aaha.org/diabetes-management/">AAHA Diabetes Management Guidelines</a>', '<a href="https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-info/diabetes">Cornell Riney Canine Health Center: Diabetes</a>'],
 "ketones-dka-diabetic-pets": ['<a href="https://www.aaha.org/diabetes-management/">AAHA Diabetes Management Guidelines</a>', '<a href="https://vet.cornell.edu/animal-health-diagnostic-center/about/news/discontinuation-acetest-confirmation-urinary-ketones">Cornell Animal Health Diagnostic Center: urine ketone testing</a>', '<a href="https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-info/diabetes">Cornell Riney Canine Health Center: Diabetes</a>'],
 }
+
+# Learn page groups (every article must appear once) and the four shown on Home
+LEARN_GROUPS = [
+("Getting started", ["first-90-days-pet-diabetes", "choosing-a-glucose-meter-for-pets"]),
+("Daily care", ["insulin-and-meal-schedule", "glucose-curve-at-home", "pet-insulin-supplies"]),
+("Vet visits", ["diabetic-pet-vet-visit-checklist"]),
+("When something seems wrong", ["diabetic-pet-emergency-or-off-day", "low-blood-sugar-diabetic-pets", "ketones-dka-diabetic-pets"]),
+]
+HOME_FEATURED = ["first-90-days-pet-diabetes", "diabetic-pet-emergency-or-off-day", "glucose-curve-at-home", "diabetic-pet-vet-visit-checklist"]
