@@ -685,6 +685,48 @@ page("learn.html", "Pet Diabetes Guides for Dog and Cat Owners | DiaPetic",
      "Plain guides for owners of diabetic dogs and cats: the first 90 days, glucose meters, insulin schedules, vet visits, low blood sugar, ketones and when to call.",
      learn_body, schema=[LEARN_SCHEMA])
 
+# ---------------- Giveaway official rules (diapetic.com/giveaway) ----------------
+# Text comes word for word from Launch/Giveaway/Giveaway-Official-Rules.md (copy kept in _build/giveaway_rules.md).
+# Not in the menu or sitemap, and noindex: a short-term page reached from the giveaway posts.
+def md_to_html(md):
+    import re as _re
+    def inline(t):
+        t = htmlmod.escape(t, quote=False)
+        return _re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    out, para, items = [], [], []
+    def flush():
+        nonlocal para, items
+        if para: out.append(f"<p>{inline(' '.join(para))}</p>"); para = []
+        if items: out.append("<ol>" + "".join(f"<li>{inline(i)}</li>" for i in items) + "</ol>"); items = []
+    title = ""
+    for line in md.splitlines():
+        l = line.strip()
+        if not l: flush(); continue
+        if l.startswith("# "): flush(); title = l[2:]; continue
+        if l.startswith("## "): flush(); out.append(f"<h2>{inline(l[3:])}</h2>"); continue
+        m = _re.match(r"\d+\.\s+(.*)", l)
+        if m and not l.startswith("##"):
+            if para: flush()
+            items.append(m.group(1)); continue
+        if items: flush()
+        para.append(l)
+    flush()
+    return title, "\n".join(out)
+_gpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "giveaway_rules.md")
+if os.path.exists(_gpath):
+    gtitle, ghtml = md_to_html(open(_gpath).read())
+    gbody = f'''
+<div class="wrap narrow">
+<header class="page-head">
+<h1>{htmlmod.escape(gtitle)}</h1>
+</header>
+<article class="article" style="margin-bottom:56px">
+{ghtml}
+</article>
+</div>
+'''
+    page("giveaway.html", "DiaPetic Holiday Giveaway: Official Rules", "Official rules for the DiaPetic Holiday Giveaway, December 15 to 21, 2026: who can enter, how to enter, the 12 DiaPetic Gold prizes and how winners are chosen.", gbody, noindex=True)
+
 # robots.txt and sitemap.xml
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: {SITE}/sitemap.xml\n")
 urls = "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>\n" for u, m in SITEMAP)
