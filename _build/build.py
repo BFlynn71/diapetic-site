@@ -564,31 +564,35 @@ FAQ_SCHEMA = {"@context": "https://schema.org", "@type": "FAQPage",
 page("faq.html", "DiaPetic FAQ | Dog & Cat Diabetes Tracking Questions", "Answers about DiaPetic, the diabetes tracker for dogs and cats: logging shots, reminders, privacy, backups, DiaPetic Gold and how to reach support.", faq_body, schema=[FAQ_SCHEMA])
 
 # ---------------- Privacy ----------------
+# Dec 5, 2026: iPhone and Android. Set PRIVACY_EFFECTIVE to the day this goes live.
+PRIVACY_EFFECTIVE = "December 5, 2026"
 privacy_body = f'''
 <div class="wrap narrow">
 <header class="page-head">
 <p class="eyebrow">Privacy</p>
 <h1>Privacy policy</h1>
-<p>Effective November 2, 2026</p>
+<p>Effective {PRIVACY_EFFECTIVE}</p>
 </header>
 <article class="article">
-<p><strong>Summary:</strong> DiaPetic does not collect your data. The information you enter remains on your iPhone. The app has no accounts, advertising, analytics or tracking, and the developer operates no server that receives your information.</p>
+<p><strong>Summary:</strong> DiaPetic does not collect your data. The information you enter remains on your phone. The app has no accounts, advertising, analytics or tracking, and the developer operates no server that receives your information.</p>
 
 <h2>Who we are</h2>
-<p>DiaPetic ("we," "us") is an iPhone app made by an independent developer. You can contact us at <a href="mailto:support@diapetic.com">support@diapetic.com</a>.</p>
+<p>DiaPetic ("we," "us") is an app for iPhone and Android phones made by an independent developer. You can contact us at <a href="mailto:support@diapetic.com">support@diapetic.com</a>.</p>
 
 <h2>Information you enter</h2>
-<p>Your pet's details, shots, meals, check-ins, glucose readings, journal entries, supplies, appointments and settings are stored only on your iPhone, in the app's private storage. We have no access to them.</p>
+<p>Your pet's details, shots, meals, check-ins, glucose readings, journal entries, supplies, appointments and settings are stored only on your phone, in the app's private storage. We have no access to them.</p>
 
-<h2>When information leaves your iPhone</h2>
-<p>Information leaves your iPhone only when you choose to share it:</p>
+<h2>When information leaves your phone</h2>
+<p>Information leaves your phone only when you choose to share it:</p>
 <ul>
-<li><strong>Sharing:</strong> reports, the pet information sheet and CSV files are sent only to the destinations you choose, such as email, Messages, AirDrop, Files or a printer.</li>
+<li><strong>Sharing:</strong> reports, the pet information sheet and CSV files are sent only to the destinations you choose, such as email, Messages, AirDrop, Files, Google Drive or a printer.</li>
 <li><strong>Email:</strong> emails to your vet and messages from the suggestion box are sent from your own email app, and you can review them before sending. Messages sent to us are used only to respond and to improve the app.</li>
-<li><strong>Backups:</strong> backup files are saved to the location you choose, such as iCloud Drive or Files. Backups stored in iCloud are kept in your own iCloud account under Apple's terms.</li>
+<li><strong>Backups on iPhone:</strong> backup files are saved to the location you choose, such as iCloud Drive or Files. Backups stored in iCloud are kept in your own iCloud account under Apple's terms.</li>
+<li><strong>Backups on Android:</strong> backup files are saved to the location you choose, such as Google Drive or a folder on your phone. Weekly copies are kept inside DiaPetic unless you choose a folder for them. DiaPetic turns off Android's automatic cloud backup, so the system does not copy your records to Google. Android's phone-to-phone transfer can move them directly to a new phone.</li>
 </ul>
 
 <h2>Permissions the app may ask for</h2>
+<h3>On iPhone</h3>
 <ul>
 <li><strong>Notifications:</strong> to deliver the reminders you turn on.</li>
 <li><strong>Calendar:</strong> to add your pet's appointments to your calendar and update or remove them when you change them in the app. DiaPetic does not read or share your other events.</li>
@@ -597,9 +601,16 @@ privacy_body = f'''
 <li><strong>Microphone and speech recognition:</strong> only while you dictate a journal entry or suggestion. Recordings are not saved; only the resulting text is kept. Speech is processed on your iPhone when supported; otherwise it is processed by Apple under Apple's privacy policy.</li>
 </ul>
 <p>You can change any of these permissions in iPhone Settings › DiaPetic.</p>
+<h3>On Android</h3>
+<ul>
+<li><strong>Notifications:</strong> to deliver the reminders you turn on.</li>
+<li><strong>Alarms and reminders:</strong> so insulin reminders arrive on time.</li>
+<li><strong>Start after a restart:</strong> so your reminders are set again after the phone restarts.</li>
+</ul>
+<p>DiaPetic for Android has no internet permission, so it cannot send anything over the internet by itself. It does not ask for your camera, photos, location, calendar or microphone. The pet photo, maps and calendar open in the apps you already use, and only what you pick comes back to DiaPetic. You can change these permissions in Settings › Apps › DiaPetic.</p>
 
 <h2>Purchases and ratings</h2>
-<p>Purchases of DiaPetic Gold and tips are processed by Apple through the App Store. We do not receive your payment information. Apple may provide us with anonymous sales information, such as the number of purchases. Rating requests are displayed by Apple.</p>
+<p>On iPhone, purchases of DiaPetic Gold and tips are processed by Apple through the App Store. On Android, purchases of DiaPetic Gold are processed by Google through Google Play. We do not receive your payment information. Apple and Google may provide us with anonymous sales information, such as the number of purchases. Rating requests are displayed by Apple or Google.</p>
 
 <h2>Children</h2>
 <p>DiaPetic is intended for adults caring for a pet and is not directed at children. We do not knowingly collect information from anyone.</p>
@@ -618,7 +629,7 @@ privacy_body = f'''
 </article>
 </div>
 '''
-page("privacy.html", "DiaPetic Privacy Policy", "DiaPetic does not collect your data. Everything you enter stays on your iPhone, with no account, no advertising and no tracking. Read the full policy.", privacy_body)
+page("privacy.html", "DiaPetic Privacy Policy", "DiaPetic does not collect your data. Everything you enter stays on your phone, with no account, no advertising and no tracking. Read the full policy.", privacy_body)
 
 # 404 and custom domain
 page("404.html", "Page not found · DiaPetic", "The page you requested does not exist.", noindex=True, body='<div class="wrap narrow"><header class="page-head"><h1>Page not found</h1><p>The page you requested does not exist. Please visit the <a href="/">home page</a>, the <a href="help.html">guide</a> or the <a href="faq.html">FAQ</a>.</p></header></div>')
