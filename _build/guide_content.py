@@ -101,7 +101,7 @@ CHAPTERS = [
 """),
 ("meds", "Medications, supplements and treats", """
 <p>Medications and supplements for the morning or evening appear as buttons under <strong>Medications</strong> in that routine. Tap one to check it off. To change when it was given, press and hold it and choose <strong>Change the time</strong>. Medications on their own schedule and medications given as needed are in the <strong>Medications</strong> tile, which appears when your pet has any of these.</p>
-<p>Supplements given with a meal appear in that meal's routine, and supplements given once a day appear in the morning routine. An unchecked supplement never keeps a routine from counting as done, so a forgotten supplement can never hide the next shot.</p>
+<p>Supplements given with a meal appear in that meal's routine, and supplements given once a day appear in the morning or evening routine, whichever you choose. An unchecked supplement never keeps a routine from counting as done, so a forgotten supplement can never hide the next shot.</p>
 <p>To record a treat from your list, tap <strong>Add a treat</strong> and enter how many were given. For anything outside the meal plan, such as table scraps or a snack your pet found, tap <strong>Something else</strong>. Extra food can raise blood sugar, so these entries are useful to your vet.</p>
 """),
 ("weight", "Weight", """
@@ -169,7 +169,7 @@ f"""<p>Record everything your pet takes in addition to insulin in {P("your pet's
 <ol>
 <li>Open <strong>Supplements</strong> or <strong>Medications</strong> and tap <strong>Add supplement</strong> or <strong>Add medication</strong>.</li>
 <li>Enter the name, the <strong>dose as prescribed</strong> (for example, "60 mg capsule") and, if you wish, its purpose.</li>
-<li>For a medication, choose a schedule: with the morning routine, with the evening routine, morning and evening, once a day, or as needed. For a supplement, choose when it is given: with the morning meal, with the evening meal, with both meals, or once a day in the morning routine.</li>
+<li>For a medication, choose a schedule: with the morning routine, with the evening routine, morning and evening, once a day, or as needed. For a supplement, choose when it is given: with the morning meal, with the evening meal, with both meals, or once a day in the morning routine or the evening routine.</li>
 <li>If a dose contains calories, as fish oil and chews often do, enter them so they are included in the day's total.</li>
 <li>Enter the start date and any notes, such as "give with food."</li>
 </ol>
