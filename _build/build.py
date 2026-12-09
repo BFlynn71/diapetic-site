@@ -330,7 +330,8 @@ MOCKS = {
 <div class="m-rt-item"><span class="m-rt-ic">🍴</span><div><span class="m-b">Meal</span> <span class="m-rt-d">Feed first</span>
 <div class="m-seg m-rt-meal"><span>All</span><span>Most</span><span>Some</span><span>None</span></div></div></div>
 <div class="m-rt-item"><span class="m-rt-ic">💉</span><div><span class="m-b">Insulin</span> <span class="m-rt-d">8 units Vetsulin U-40</span>
-<div class="m-rt-give">Give 8 units</div></div></div>
+<div class="m-rt-last"><i aria-hidden="true"></i>Last shot: Right shoulder, last night</div>
+<div class="m-rt-giverow"><div class="m-rt-give">Give 8 units</div><span class="m-rt-pin" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M9 16 C9 16 3.5 10.5 3.5 7 A5.5 5.5 0 0 1 14.5 7 C14.5 10.5 9 16 9 16 Z" fill="none" stroke="#CC660A" stroke-width="1.8" stroke-linejoin="round"/><circle cx="9" cy="7" r="2" fill="#CC660A"/></svg></span></div></div></div>
 <div class="m-rt-item"><span class="m-rt-ic">💊</span><div><span class="m-b">Supplements</span> <span class="m-rt-d">1 to check off</span>
 <div><span class="m-rt-chip"><span class="m-check" aria-hidden="true"></span>Fish oil</span></div></div></div>
 </div></div>
@@ -345,7 +346,7 @@ MOCKS = {
 <div class="m-tile"><span class="m-sub" style="color:var(--m-green-t)">Walks</span><b>No walks</b><span class="m-sub">Add a walk</span></div>
 <div class="m-tile"><span class="m-sub" style="color:var(--m-indigo-t)">Log weight</span><b>48 lb</b><span class="m-sub">Last on Oct 12</span></div>
 </div>
-''', "At a glance rings sit under the date. The routine for the time of day is in front, with the other routine's tab behind it, and tiles open the rest of the day.", "Tracker with At a glance rings for meals, shots and calories, the routine card with the Morning tab in front and the Evening tab behind, a progress bar showing 0 of 3 done, meal buttons All, Most, Some and None, a Give 8 units button, Fish oil to check off, the When was the shot given menu, and tiles for check-ins, glucose and ketones, walks and weight"),
+''', "At a glance rings sit under the date. The routine for the time of day is in front, with the other routine's tab behind it, and tiles open the rest of the day.", "Tracker with At a glance rings for meals, shots and calories, the routine card with the Morning tab in front and the Evening tab behind, a progress bar showing 0 of 3 done, meal buttons All, Most, Some and None, a line saying the last shot was given in the right shoulder last night, a Give 8 units button with a pin button beside it for the shot location, Fish oil to check off, the When was the shot given menu, and tiles for check-ins, glucose and ketones, walks and weight"),
 
 "journal": fig('''
 <div class="m-nav"><span>Cancel</span><b>Thu, Oct 15</b><span class="m-b">Save</span></div>
@@ -517,6 +518,7 @@ faq_groups = [
 ("Can I track ketones?", "<p>Yes. Open the <strong>Glucose &amp; ketones</strong> tile on the Tracker and tap <strong>Add ketone test</strong>. You can record a urine strip result (Negative, Trace, Small, Moderate or Large) or a blood ketone meter reading in mmol/L. A positive result asks you to call your veterinarian and links to the DKA guide. Ketone tests are free and appear in History, Reports and the PDF report. See <a href=\"guide-glucose.html#ketones\">Ketone tests</a>.</p>"),
 ("Can I log a shot without opening the app?", "<p>Yes. Press and hold the shot reminder and tap <strong>Given just now</strong>. The button also appears on an Apple Watch. It records the prescribed units at the current time. If the shot needs a second look, for example if a shot is already logged, DiaPetic records nothing and sends a message explaining why.</p>"),
 ("Why did DiaPetic ask if I am sure?", "<p>DiaPetic asks before saving a shot when another shot is already logged within about 10 hours of that time. This helps catch the same shot being given twice, for example when two people care for your pet. The check only compares the times in your records. It never suggests a dose.</p><p>If you are unsure whether a shot was given, do not give another one. Call your vet.</p>"),
+("Can I record where each shot was given?", "<p>Yes, on iPhone. Tap the pin button beside <strong>Give</strong> and tap the spot on the outline of your dog or cat: the scruff, either shoulder, either side or either hip. The card then shows where the last shot was given, which helps if your veterinarian has asked you to switch sides. Choosing a spot is optional and free. DiaPetic only records the location and never suggests one, so ask your vet which spots to use.</p>"),
 ("Can I use DiaPetic for a cat, or for more than one pet?", "<p>Yes. DiaPetic works for both dogs and cats. Your first pet is free, and additional pets are included with DiaPetic Gold.</p>"),
 ("Can two people use DiaPetic for the same pet?", "<p>Not yet. Each iPhone currently keeps its own records. Sharing between family members is planned for a future update.</p>"),
 ("Why are reminders not appearing?", "<p>First, go to iPhone <strong>Settings › Notifications › DiaPetic</strong> and make sure notifications are allowed. Then check that a Focus mode, such as Sleep or Do Not Disturb, is not silencing them. In DiaPetic, open your pet's tab › Reminders to confirm that the reminder is turned on.</p>"),

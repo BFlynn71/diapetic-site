@@ -254,4 +254,9 @@ section { padding-block: 44px; }
 .mock .m-rt-meal span { background: var(--m-card); }
 .mock .m-rt-meal span.sel { background: var(--rt-band); color: #FFFFFF; }
 .mock .m-rt-give { margin-top: 8px; background: var(--rt-band); color: #FFFFFF; text-align: center; font-weight: 800; font-size: 14px; padding: 9px; border-radius: 10px; white-space: nowrap; }
+.mock .m-rt-giverow { display: flex; gap: 6px; margin-top: 8px; }
+.mock .m-rt-giverow .m-rt-give { flex: 1; margin-top: 0; }
+.mock .m-rt-pin { flex: 0 0 38px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border: 1.5px solid rgba(204,102,10,0.45); border-radius: 10px; }
+.mock .m-rt-last { display: flex; align-items: center; gap: 5px; margin-top: 6px; font-size: 11px; color: #4F4F54; }
+.mock .m-rt-last i { width: 9px; height: 9px; border-radius: 50%; border: 1.5px dashed #C75400; display: inline-block; }
 .mock .m-rt-chip { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; background: var(--m-card); padding: 6px 12px 6px 8px; border-radius: 10px; font-weight: 600; font-size: 13px; white-space: nowrap; }
