@@ -92,7 +92,7 @@ CHAPTERS = [
 ("shots", "Recording a shot", """
 <ol>
 <li>Tap <strong>Give</strong> under Insulin, which shows the prescribed dose, for example "Give 8 units."</li>
-<li>Choose when the shot was given: <strong>Just now</strong>, <strong>At the scheduled time</strong>, or <strong>A different time…</strong> to enter the exact time. <strong>At the scheduled time</strong> appears once that time has passed, so a shot given early is recorded when it was actually given. A time that has not happened yet cannot be saved.</li>
+<li>Choose when the shot was given: <strong>Just now</strong>, <strong>At the scheduled time</strong>, or <strong>A different time…</strong> to enter the exact time. <strong>At the scheduled time</strong> appears once that time has passed, so a shot given early is recorded when it was actually given. A time that has not happened yet cannot be saved: for today, the time wheel stops at the current time, and a later time that is typed changes to the current time.</li>
 <li>Insulin then shows a check with the dose and time, for example "8 units at 7:04 AM," so anyone checking later can see that it was given.</li>
 </ol>
 <p>If another shot is already logged within about 10 hours of the time you chose, DiaPetic asks whether you are sure before saving. This check helps when two people care for the same pet. Tap <strong>Log this shot</strong> to save it, or <strong>Cancel</strong> to save nothing. The check only compares the times in your records. It never suggests a dose.</p>
